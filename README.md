@@ -1,4 +1,4 @@
-# ⚛️ React Guide
+# ⚛️ React Guide  
 
 React öyrənənlər üçün "handbook" və lazımlı linklər -- 12.12.2025
 ## Mündəricat
