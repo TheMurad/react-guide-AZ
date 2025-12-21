@@ -1,6 +1,6 @@
 # ⚛️ React Guide  
 
-React öyrənənlər üçün "handbook" və lazımlı linklər -- 12.12.2025
+React öyrənənlər üçün "handbook" və lazımlı linklər -- 12.12.2025 (YENİLƏNMİR)
 ## Mündəricat
 
   - [Rəsmi Sənədlər (Official Docs)](https://www.google.com/search?q=%23r%C9%99smi-s%C9%99n%C9%99dl%C9%99r-official-docs)
